@@ -180,3 +180,23 @@ Este proyecto fue creado con fines de demostración técnica.
 - Clean Architecture Principles
 - Best Practices en Android Development
 
+--- 
+**UI PREVIEW*
+
+## Home Dashboard
+<img width="825" height="1786" alt="image" src="https://github.com/user-attachments/assets/7460fa08-0902-4ad9-8c3c-3e622d0fbe24" />
+
+---
+### Filter
+<img width="803" height="1745" alt="image" src="https://github.com/user-attachments/assets/4a25c275-1cfd-41b9-bb5d-9fc057c4e9da" />
+
+## Form
+
+<img width="844" height="1769" alt="image" src="https://github.com/user-attachments/assets/1ce356d7-c31c-4dc1-bad8-8cc52ae064e1" />
+
+## Add Employee
+<img width="862" height="1800" alt="image" src="https://github.com/user-attachments/assets/93e738f6-65c0-4c7f-b5b5-5925a642adb3" />
+
+
+
+
