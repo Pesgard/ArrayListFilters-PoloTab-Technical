@@ -162,8 +162,8 @@ La aplicación incluye 15 empleados de ejemplo con:
 
 ## 👨‍💻 Autor
 
-**Pedro Esgard**
-- Desarrollador Android Senior
+**Peinado Esgard**
+- Desarrollador Android
 - Especializado en Jetpack Compose y arquitecturas modernas
 
 ## 📄 Licencia
